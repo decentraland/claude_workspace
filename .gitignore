@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code local settings (per-user overrides)
+.claude/settings.local.json
+
+# Packaged skills (built from skills/<name>/ via `zip -r`)
+skills/*.zip
